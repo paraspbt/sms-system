@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-SmsSenderApplication<sms-sender>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.meesho.sms_sender.SmsSenderApplication",
+            "projectName": "sms-sender",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
